@@ -1,0 +1,56 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+frontend/.env.production.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+coverage/
+**/coverage/
+.vite/
+**/.vite/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Git rewrite tools
+.git-rewrite/
+
+# Uploads / user generated content
+backend/server/uploads/
+
+# Sensitive files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+*.sql
+*.sqlite
+*.sqlite3
+*.db
